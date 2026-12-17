@@ -26,7 +26,7 @@ const clinicalPillars = [
     subtitle:
       'Specialist-led medical pathways engineered for precision, safety and measurable clinical outcomes.',
     image:
-      '/serviceslist1.jpg',
+      '/sanjayandpatient.png',
     tag: 'MEDICAL EXCELLENCE',
 
     services: [

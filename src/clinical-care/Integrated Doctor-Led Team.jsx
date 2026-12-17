@@ -129,26 +129,7 @@ export default function IntegratedDoctorLedTeam() {
   </a>
 </div>
 
-          <div className="idl-trust-mini">
-            <div className="idl-avatars">
-              <img
-                src="https://i.pravatar.cc/100?img=15"
-                alt="doctor"
-              />
-              <img
-                src="https://i.pravatar.cc/100?img=16"
-                alt="nurse"
-              />
-              <img
-                src="https://i.pravatar.cc/100?img=33"
-                alt="therapist"
-              />
-            </div>
-
-            <span>
-              Doctor-Led Clinical Care for Families Across Chennai
-            </span>
-          </div>
+          
 
         </div>
 

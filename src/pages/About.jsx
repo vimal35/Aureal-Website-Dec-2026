@@ -607,7 +607,7 @@ const AboutUs = () => {
             <ScrollReveal delay={0.75} direction="up" className="stat-item">
               <StatNumber target={5} />
               <p className="stat-label">Centre</p>
-              <span>Chennai • Kottayam • Kochi • Chennai • Bangalore</span>
+              <span>Chennai • Kerala • Kochi • Pondicherry</span>
             </ScrollReveal>
             <ScrollReveal delay={0.9} direction="up" className="stat-item">
               <StatNumber target={100} suffix="%" />

@@ -219,16 +219,24 @@
    HERO IMAGE
 ========================================================= */
 
+/* =========================================
+   HERO IMAGE WITH FLOATING OVERLAY CARDS
+========================================= */
+
 .msc-hero-visual {
   position: relative;
+  width: 100%;
+  padding: 0;
 }
 
 .msc-image-card.main {
   position: relative;
+  width: 100%;
   border-radius: 28px;
   overflow: hidden;
   box-shadow: var(--shadow);
   background: white;
+  isolation: isolate;
 }
 
 .msc-image-card.main img {
@@ -236,39 +244,53 @@
   height: 520px;
   object-fit: cover;
   display: block;
+  border-radius: 28px;
 }
+
+/* Floating Overlay Cards */
 
 .msc-float-card {
   position: absolute;
-  background: white;
+  z-index: 3;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-radius: 16px;
-  padding: 12px 14px;
+  padding: 13px 16px;
   display: flex;
   gap: 12px;
   align-items: center;
-  box-shadow: 0 16px 40px rgba(18, 58, 43, .14);
-  border: 1px solid var(--border);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  max-width: calc(100% - 32px);
 }
+
+/* First Box - Top Left */
 
 .msc-float-card.top {
   top: 22px;
-  left: -22px;
+  left: 20px;
 }
+
+/* Second Box - Bottom Right */
 
 .msc-float-card.bottom {
-  bottom: 88px;
-  right: -18px;
+  bottom: 22px;
+  right: 20px;
 }
 
+/* Icon Styling */
+
 .msc-float-card .icon {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
   background: var(--purple-light);
   color: var(--purple);
   display: grid;
   place-items: center;
-  border-radius: 10px;
-  font-size: 18px;
+  border-radius: 12px;
+  font-size: 19px;
 }
 
 .msc-float-card .icon.green {
@@ -277,15 +299,25 @@
   font-weight: 800;
 }
 
+/* Text Styling */
+
 .msc-float-card strong {
   display: block;
   font-size: 13px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.4;
 }
 
 .msc-float-card span {
+  display: block;
   font-size: 11.5px;
   color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.4;
 }
+
+/* Stats */
 
 .msc-stats {
   display: grid;
@@ -319,6 +351,61 @@
   text-transform: uppercase;
   letter-spacing: .06em;
   color: var(--muted);
+}
+
+/* Responsive */
+
+@media (max-width: 860px) {
+  .msc-image-card.main img {
+    height: 420px;
+  }
+
+  .msc-float-card.top {
+    top: 16px;
+    left: 14px;
+  }
+
+  .msc-float-card.bottom {
+    bottom: 16px;
+    right: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .msc-image-card.main img {
+    height: 360px;
+  }
+
+  .msc-float-card {
+    padding: 9px 11px;
+    gap: 8px;
+    border-radius: 12px;
+  }
+
+  .msc-float-card .icon {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    font-size: 16px;
+  }
+
+  .msc-float-card strong {
+    font-size: 11px;
+  }
+
+  .msc-float-card span {
+    font-size: 10px;
+  }
+
+  .msc-float-card.top {
+    top: 12px;
+    left: 10px;
+  }
+
+  .msc-float-card.bottom {
+    bottom: 12px;
+    right: 10px;
+  }
 }
 
 

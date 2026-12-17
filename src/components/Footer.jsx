@@ -368,8 +368,8 @@ const Footer = () => {
                   <p className="contact-value">
                     No.3, Cardinal Street, COLAS NAGAR, UPPLAM, PONDICHERRY -
                     605001
-                    <br />
-                    <strong>CENTRES:</strong> LAWSPET, VILLIANUR, CUDDALORE
+                    <br /><br />
+                    <strong>CENTRES:</strong> Chennai, Kerala, Cochin, Pondicherry
                   </p>
                 </div>
               </li>

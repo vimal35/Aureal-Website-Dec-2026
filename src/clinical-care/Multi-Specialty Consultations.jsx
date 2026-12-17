@@ -102,69 +102,54 @@ export default function MultiSpecialtyConsultations() {
   </a>
 </div>
 
-          <div className="msc-trust-row">
-            <div className="avatars">
-              <img
-                src="https://i.pravatar.cc/100?img=12"
-                alt="doctor"
-              />
-              <img
-                src="https://i.pravatar.cc/100?img=32"
-                alt="doctor"
-              />
-              <img
-                src="https://i.pravatar.cc/100?img=8"
-                alt="doctor"
-              />
-            </div>
-
-            <p>
-              Trusted by families across Chennai & Chennai
-            </p>
-          </div>
+          
         </div>
 
-        <div className="msc-hero-visual">
-          <div className="msc-image-card main">
-            <img
-              src="/multi1.jpg"
-              alt="Doctor led multi-specialty consultation in Chennai"
-            />
+        
+<div className="msc-hero-visual">
+  <div className="msc-image-card main">
+    <img
+      src="/multi1.jpg"
+      alt="Doctor led multi-specialty consultation in Chennai"
+    />
 
-            <div className="msc-float-card top">
-              <div className="icon">🩺</div>
-              <div>
-                <strong>One Shared Record</strong>
-                <span>No repeated history</span>
-              </div>
-            </div>
+    {/* TOP OVERLAY CARD */}
+    <div className="msc-float-card top">
+      <div className="icon">🩺</div>
+      <div>
+        <strong>One Shared Record</strong>
+        <span>No repeated history</span>
+      </div>
+    </div>
 
-            <div className="msc-float-card bottom">
-              <div className="icon green">✓</div>
-              <div>
-                <strong>Physician-Owned Plan</strong>
-                <span>Single point of accountability</span>
-              </div>
-            </div>
-          </div>
+    {/* BOTTOM OVERLAY CARD */}
+    <div className="msc-float-card bottom">
+      <div className="icon green">✓</div>
+      <div>
+        <strong>Physician-Owned Plan</strong>
+        <span>Single point of accountability</span>
+      </div>
+    </div>
+  </div>
 
-          <div className="msc-stats">
-            <div>
-              <b>20+</b>
-              <span>Specialties</span>
-            </div>
+  <div className="msc-stats">
+    <div>
+      <b>20+</b>
+      <span>Specialties</span>
+    </div>
 
-            <div>
-              <b>1</b>
-              <span>Unified Record</span>
-            </div>
+    <div>
+      <b>1</b>
+      <span>Unified Record</span>
+    </div>
 
-            <div>
-              <b>24/7</b>
-              <span>Initial Triage</span>
-            </div>
-          </div>
-        </div>
+    <div>
+      <b>24/7</b>
+      <span>Initial Triage</span>
+    </div>
+  </div>
+</div>
+
       </section>
 
       {/* OVERVIEW */}

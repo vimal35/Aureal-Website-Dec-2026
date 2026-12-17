@@ -219,12 +219,7 @@ function BenefitIcon({ type }) {
 function Care() {
   return (
     <section className="care-section">
-      <div className="care-blob care-blob-top" />
-      <div className="care-blob care-blob-bottom" />
-      <div className="care-dots care-dots-left" />
-      <div className="care-dots care-dots-right" />
-      <div className="care-wave care-wave-left" />
-      <div className="care-wave care-wave-right" />
+      
 
       <div className="care-container">
         <header className="care-heading">
@@ -358,7 +353,7 @@ function Care() {
             <div className="core-disc">
               <div className="core-photo">
                 <img
-                  src="/dr-sanjay.png"
+                  src="/sanjayandpatient.png"
                   alt="Patient receiving compassionate home healthcare"
                 />
                 <div className="core-photo-shine" />

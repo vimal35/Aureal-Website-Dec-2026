@@ -283,10 +283,7 @@ export default function WellnessPreventiveCare() {
                 </svg>
               </div>
 
-              <div>
-                <b>Doctor-Led Preventive Care</b>
-                <p>Concerning trends escalated for physician review</p>
-              </div>
+              
             </div>
 
             <div className="wpc-float br">
